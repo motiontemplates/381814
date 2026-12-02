@@ -3,7 +3,7 @@
 Turn three portraits into flowing two-color halftone dots that disperse and regroup into a title.
 
 Template & full download: https://motiongit.com/@prism-studio/visual-art-a-halftone
-Version: 2.6.8
+Version: 2.6.9
 Demo available. Check the official page for current download availability.
 
 ## Technical reference
