@@ -1,7 +1,7 @@
 # Halftone Dots · Portrait Title · MotionGit .motion
 
 Template and full package: https://motiongit.com/@prism-studio/visual-art-a-halftone
-Version: 2.6.9
+Version: 2.6.10
 Demo available. Check the official page for current download availability.
 
 Declared runtime profile: html-canvas/1.

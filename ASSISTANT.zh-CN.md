@@ -3,7 +3,7 @@
 三张人像化为流动的双色网点，散开后重新汇聚成标题，适合人像与主题开场。
 
 模板与完整下载: https://motiongit.com/@prism-studio/visual-art-a-halftone
-版本: 2.6.9
+版本: 2.6.10
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
